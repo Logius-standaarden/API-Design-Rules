@@ -1240,12 +1240,12 @@ The following modules are normative for all REST API's.
   <dl>
     <dt>Statement</dt>
     <dd>
-       <p>The [[[ADR-GEO]]] version 1.0.x MUST be applied when providing geospatial data or functionality.
+       <p>The [[[ADR-geospatial]]] version 1.0.x MUST be applied when providing geospatial data or functionality.
        <p class="note">Geospatial data refers to information that is associated with a physical location on Earth, often expressed by its 2D/3D coordinates.
     </dd>
     <dt>Rationale</dt>
     <dd>
-      The [[[ADR-GEO]]] formalises as set of rules regarding:
+      The [[[ADR-geospatial]]] formalises as set of rules regarding:
       <ol>
          <li>How to encode geospatial data in request and response payloads.</li>
          <li>How resource collections can be filtered by a given bounding box.</li>
@@ -1304,3 +1304,25 @@ If both the signing and encryption modules apply, use the following flow of oper
    </div>
    <figcaption>Signing in combination with encryption</figcaption>
 </figure>
+
+<div class="rule" id="/core/modules/pagination" data-type="functional">
+  <p class="rulelab">Apply the pagination module when providing segmented subsets of a collection</p>
+  <dl>
+    <dt>Statement</dt>
+    <dd>
+       <p>The [[[ADR-pagination]]] version 1.0.x MUST be applied when providing functionality such that an API consumer can request a segmented subset of a collection.
+       <p class="note">This rule does not dictate pagination.
+       Instead, it only applies in situations where there is a need for a client to retrieve a subset of a collection, as retrieving the whole collection is too costly or infeasible.
+       In those situations, [[[ADR-pagination]]] specifies how to paginate.
+    </dd>
+    <dt>Rationale</dt>
+    <dd>
+      The [[[ADR-pagination]]] formalises as set of rules regarding:
+      <ol>
+         <li>Which pagination formats to use.</li>
+         <li>Which query parameter names to use.</li>
+         <li>Which guarantees and limits are documented in an OpenAPI specification.</li>
+      </ol>
+    </dd>
+  </dl>
+</div>

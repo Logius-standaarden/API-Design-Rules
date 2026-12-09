@@ -71,6 +71,19 @@ loadRespecWithConfiguration({
       publisher: "Logius",
       title: "API Design Rules Module: Encryption",
     },
+    "ADR-geospatial": {
+      authors: ["L. van den Brink", "P. Bresters", "P. van Genuchten", "G. Mathijssen", "M. Strijker"],
+      date: "December 08, 2026",
+      href: "https://gitdocumentatie.logius.nl/publicatie/api/mod-geo/1.0/",
+      publisher: "Logius",
+      title: "API Design Rules Module: Geospatial"
+    },
+    "ADR-pagination": {
+      authors: ["A.G. Green"],
+      href: "https://gitdocumentatie.logius.nl/publicatie/api/mod-pagination/1.0/",
+      publisher: "Logius",
+      title: "API Design Rules Module: Pagination",
+    },
     "ADR-signing": {
       authors: ["P. Haasnoot"],
       href: "https://gitdocumentatie.logius.nl/publicatie/api/mod-signing/1.0/",
