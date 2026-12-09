@@ -79,7 +79,7 @@ loadRespecWithConfiguration({
       title: "API Design Rules Module: Geospatial"
     },
     "ADR-pagination": {
-      authors: ["A. Green"],
+      authors: ["A.G. Green"],
       href: "https://gitdocumentatie.logius.nl/publicatie/api/mod-pagination/1.0/",
       publisher: "Logius",
       title: "API Design Rules Module: Pagination",
